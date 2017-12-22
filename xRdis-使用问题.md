@@ -7,7 +7,8 @@
    hiredis在win下编译使用，可以看下微软的：https://github.com/MSOpenTech/redis
    编译好win下的hiredis后，就可以直接在C++里使用xredis了。
 
-### 3.redis连接超时后断开，有没有相应的自动重连机制呢？比如redis的连接，由于长时间不通讯，这时候会被redis服务器断开，这时候我需要手动重新启动xredis还是可以设置什么方式保持连接？
+### 3.redis连接超时后断开，有没有相应的自动重连机制呢？
+    比如redis的连接，由于长时间不通讯，这时候会被redis服务器断开，这时候我需要手动重新启动xredis还是可以设置什么方式保持连接？
     xrdis提供keepalive方法，需要使用者自己按需要定时调用，检测连接异常，keepalive内部检测连接异常时会尝试重连接。
 
 ### 4.xRedisClient支持redis cluster么？
