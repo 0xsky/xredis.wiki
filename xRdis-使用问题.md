@@ -13,7 +13,8 @@
 
 ### 4.xRedisClient支持redis cluster么？
     xRedisClient主要是一个redis的client,内部实现了基于数据分片的多节点存储，是不同于redis官方的集群实现。
-不能支持访问redis cluster的。不过，为了方便C++访问redis cluster的需要，xredis单独封装了一个支持访问redis cluster的xRedisClusterClient类，https://github.com/0xsky/xredis/blob/master/src/xRedisClusterClient.h
-具体的使用方法请看demo示例。
+    不能支持访问redis cluster的。不过，为了方便C++访问redis cluster的需要，xredis单独封装了一个支持访问redis cluster的
+    xRedisClusterClient类，https://github.com/0xsky/xredis/blob/master/src/xRedisClusterClient.h
+    具体的使用方法请看demo示例。
 
 
